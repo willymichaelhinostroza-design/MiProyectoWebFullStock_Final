@@ -1,0 +1,88 @@
+<%- include('partials/header'); %>
+
+    <main>
+      <div class="hero">
+        <h2>Nuevos productos disponibles</h2>
+        <p>
+          Un pequeño lote de increíbles productos acaba de llegar. Agrega tus
+          favoritos al carrito antes que se agoten.
+        </p>
+        <button class="hero__cta">Comprar ahora</button>
+      </div>
+      <section class="categories container">
+        <div class="categories__intro">
+          <h2 class="categories__title">Compra por categoría</h2>
+          <p class="categories__description">
+            Explora nuestra selección de productos especialmente diseñados para
+            desarrolladores web. Encuentra lo que buscas navegando por nuestras
+            categorías de polos, tazas, stickers y más.
+          </p>
+        </div>
+        <div class="categories__content">
+          <% categories.forEach((category) => { %>
+            <a href="/categories/<%=category.id%>">
+              <div class="category">
+                <img
+                  class="category__image"
+                  src="<%=category.imagePath%>"
+                  alt="<%=category.imageDescription%>"
+                />
+                <h3 class="category__title"><%=category.name%></h3>
+                <p class="category__description">
+                  <%=category.description%>
+                </p>
+              </div>
+            </a>
+          <% }) %>
+        </div>
+      </section>
+      <section class="features">
+        <div class="container">
+          <h2 class="features__title">Nuestra Promesa de Calidad</h2>
+
+          <div class="features__grid">
+            <article class="feature">
+              <img src="/images/camion.png" alt="Entrega rápida" class="feature__icon" />
+              <h3 class="feature__heading">Entrega rápida</h3>
+              <p class="feature__text">
+                Recibe tus productos en tiempo récord, directo a tu puerta, para que
+                puedas disfrutar de ellos cuanto antes.
+              </p>
+            </article>
+
+            <article class="feature">
+              <img src="/images/polo.png" alt="Satisfacción garantizada" class="feature__icon" />
+              <h3 class="feature__heading">Satisfacción Garantizada</h3>
+              <p class="feature__text">
+                Tu felicidad es nuestra prioridad. Si no estás 100% satisfecho,
+                estamos aquí para ayudarte con cambios o devoluciones.
+              </p>
+            </article>
+
+            <article class="feature">
+              <img src="/images/certificado.png" alt="Materiales de alta calidad" class="feature__icon" />
+              <h3 class="feature__heading">Materiales de Alta Calidad</h3>
+              <p class="feature__text">
+                Nos aseguramos de que todos nuestros productos estén hechos con
+                materiales de la más alta calidad.
+              </p>
+            </article>
+
+            <article class="feature">
+              <img src="/images/foco.png" alt="Diseños exclusivos" class="feature__icon" />
+              <h3 class="feature__heading">Diseños Exclusivos</h3>
+              <p class="feature__text">
+                Cada producto está diseñado pensando en los desarrolladores, con
+                estilos únicos que no encontrarás en ningún otro lugar.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+
+    </main>
+<%- include('partials/footer'); %>
+
+  </body>
+</html>

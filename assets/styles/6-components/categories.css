@@ -1,0 +1,27 @@
+.categories {
+  padding-top: var(--space-6); /* 24px */
+}
+
+.categories__content {
+  display: flex;
+  gap: var(--space-8);
+}
+
+
+.categories__intro {
+  max-width: 720px;
+  margin-bottom: var(--space-8);
+}
+
+.categories__title {
+  font-size: var(--font-size-9);
+  font-weight: 700;
+  margin-bottom: var(--space-6);
+  color: var(--foreground);
+}
+
+.categories__description {
+  font-size: var(--font-size-4);
+  line-height: 1.6;
+  color: color-mix(in srgb, var(--foreground) 65%, transparent);
+}

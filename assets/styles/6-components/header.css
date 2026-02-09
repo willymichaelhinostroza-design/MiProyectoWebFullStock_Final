@@ -1,0 +1,82 @@
+/* Top bar */
+.topbar {
+  background-color: var(--black);
+  color: var(--white);
+  font-size: var(--font-size-3-5);
+}
+
+.topbar__content {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-6);
+  padding-block: 8px;
+}
+
+.topbar a {
+  color: var(--white);
+  text-decoration: none;
+}
+
+/* Main header */
+.header {
+  background-color: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+.header__content {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  padding-block: var(--space-6);
+}
+
+/* Logo */
+.header__logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 40px;          /* desktop */
+  width: auto;
+  display: block;
+}
+
+
+/* Nav */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-8);
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--foreground);
+  font-weight: 500;
+}
+
+/* Cart */
+.header__cart img {
+  width: 24px;
+  height: 24px;
+}
+
+
+@media (max-width: 768px) {
+  .header__content {
+    grid-template-columns: 1fr auto;
+    row-gap: var(--space-4);
+  }
+
+  .nav {
+    grid-column: 1 / -1;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo {
+    height: 32px;
+  }
+}
